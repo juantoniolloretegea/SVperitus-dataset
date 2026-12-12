@@ -1,6 +1,10 @@
 # Dominios: conocimiento y Universos
 
-**Revisión documental: 29 de octubre de 2026.**
+**Revisión documental del 12 de diciembre de 2026.**
+
+[Inmunología · mapa de operaciones y primer expediente](inmunologia/inicio.md) · [Ciberseguridad Inteligente · consolidación y adenda](ciberseguridad-inteligente/inicio.md)
+
+Inmunología identificó **32 operaciones candidatas** y delimitó una primera operación. Ciberseguridad Inteligente consolidó **32 definiciones paramétricas dentro de un solo Universo**. Las dos cifras describen objetos distintos. Cada expediente enlaza las versiones de las fuentes y su recepción por el Lenguaje.
 
 Esta carpeta conserva los expedientes de conocimiento, Universos y antecedentes de los dominios del Sistema Vectorial SV. La carpeta [agentes](../agentes/README.md) identifica a los Agentes Especializados y sus fases. La constitución del conocimiento y la definición del agente cumplen funciones complementarias y mantienen sus propias fuentes, versiones y condiciones de recepción.
 
@@ -8,8 +12,8 @@ Esta carpeta conserva los expedientes de conocimiento, Universos y antecedentes 
 
 | Dominio | Documentación y alcance |
 | --- | --- |
-| [Inmunología](inmunologia/) | Marco de Universos, subdominios y módulos; mapa profesional de operaciones candidatas; expedientes de conocimiento y delimitación de OP-IMM-001. El [capítulo de Inmunología](https://documentos-sv.itvia.online/dominios/universos/inmunologia.html) explica sus versiones, exclusiones y condiciones de uso. |
-| [Ciberseguridad Inteligente](ciberseguridad-inteligente/) | Expedientes del dominio y del Universo OP-CYB-001, referido a la evidencia y legitimidad de corregir una vulnerabilidad mediante actualización. El [capítulo de Ciberseguridad](https://documentos-sv.itvia.online/dominios/universos/ciberseguridad.html) distingue ese objeto del alcance previsto del agente y de su realización material. |
+| [Inmunología](inmunologia/inicio.md) | Marco de Universos, subdominios y módulos; mapa profesional de operaciones candidatas; expedientes de conocimiento y delimitación de OP-IMM-001. El [capítulo de Inmunología](https://documentos-sv.itvia.online/dominios/universos/inmunologia.html) explica sus versiones, exclusiones y condiciones de uso. |
+| [Ciberseguridad Inteligente](ciberseguridad-inteligente/inicio.md) | Expedientes del dominio y del Universo OP-CYB-001, referido a la evidencia y legitimidad de corregir una vulnerabilidad mediante actualización. El [capítulo de Ciberseguridad](https://documentos-sv.itvia.online/dominios/universos/ciberseguridad.html) distingue ese objeto del alcance previsto del agente y de su realización material. |
 
 El [libro de Dominios y Universos](https://documentos-sv.itvia.online/dominios/universos/conceptos.html) mantiene las definiciones comunes. La [relación entre alcance y acceso](../agentes/ALCANCE-Y-ACCESO.md) distingue el dominio completo de referencia, sus delimitaciones expresas, las operaciones constituidas y los permisos. Cada consulta utiliza el conocimiento y las dependencias pertinentes a su objeto, dentro de las facultades concedidas.
 
